@@ -1,0 +1,24 @@
+body {
+    padding: 0;
+    margin: 0;
+}
+
+main {
+    padding: 20px;
+}
+
+.problem {
+    border: 1px solid #777;
+    padding: 0 20px;
+    margin: 20px 0;
+}
+.problem .info {
+    font-weight: 400;
+}
+
+.problem .problem-label {
+    margin: 10px 0 5px;
+}
+.problem .condition {
+    margin-top: 0;
+}

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>幾何メモ</title>
+
+    <script>
+    window.MathJax = {
+        tex: {
+            inlineMath: [['$', '$']],
+            displayMath: [['$$', '$$']]
+        },
+        options: {
+            enableMenu: false
+        }
+    };
+    </script>
+</head>
+<body>
+
+<main>
+    <h1>幾何メモ</h1>
+    <p>G分野の問題を解いた感想や解法のモチベーションを残します。</p>
+    
+    <h2>目標</h2>
+    <ul>
+        <li>JMO本選に出られるような幾何の力を身に着ける。</li>
+        <li>OMCのG分野の青問題を解けるようにする。</li>
+    </ul>
+    <!--
+    <h2>見出し</h2>
+    <ul>
+        <li>問題を見た時の直感</li>
+    </ul>-->
+    
+    <hr>
+    <h2>問題を見た時の直感</h2>
+    <h3>台形</h3>
+    <ul>
+        <li>平行</li>
+        <li>錯角</li>
+        <li>相似</li>
+        <li>等積変形</li>
+    </ul>
+
+    <hr>
+    <h2>以下に幾何の問題をまとめます。</h2>
+    <div class="problem">
+        <h3>2014JJMO第8問 <span class="info">(Diff: -, WA: -, Date: 26/07/06)</span></h3>
+        <h4 class="problem-label">問題設定</h4>
+        <ul class="condition">
+            <li>等脚台形</li>
+            <li>直角</li>
+        </ul>
+        <p>直線で反転すればきれいな正六角形になる！と思ったが計算が合わず。どこに論理が崩れている箇所があるのでしょうか？</p>
+    </div>
+    <div class="problem">
+        <h3>OMCB051(C) <span class="info">(Diff: 1642, WA: -, Date: 26/07/06)</span></h3>
+        <h4 class="problem-label">問題設定</h4>
+        <ul class="condition">
+            <li>凸四角形</li>
+            <li>長さと角度の条件</li>
+        </ul>
+        <p>条件が少なくて計算が進まないし、角度を追っても相似が見つからない...</p>
+        <h4 class="problem-label">解法</h4>
+        <p>四角形の外部に補助点を取る。すると相似が見える。あとは比の計算で終わり。</p>
+    </div>
+    <div class="problem">
+        <h3>OMCB054(D) <span class="info">(Diff: 722, WA: 0, Date: 26/07/06)</span></h3>
+        <h4 class="condition-label">問題設定</h4>
+        <ul class="condition">
+            <li>台形</li>
+            <li>長さの条件</li>
+        </ul>
+        <p>長さが $2AC - AB = 4$ のように式で与えられていた。</p>
+        <p>台形といえば相似だから、2つ目の式が立ち答えを導ける。</p>
+    </div>
+    <div class="problem">
+        <h3>SOMC009(A) <span class="info">(Diff: N/A, WA: 0, Date: 26/07/05)</span></h3>
+        <h4 class="problem-label">問題設定</h4>
+        <ul class="condition">
+            <li>内角すべてが $120^\circ$ の六角形</li>
+            <li>その内部に正三角形がある</li>
+            <li>長さの条件</li>
+        </ul>
+        <p>8分くらいかけて六角形を拡張すれば大きな正三角形になると気づいた。</p>
+        <p>それから2分かけて、3つの合同な三角形に気づいた。</p>
+    </div>
+    <div class="problem">
+        <h3>OMC289(A) <span class="info">(Diff: 5, WA: 1, Date: 26/06/30)</span></h3>
+        <h4 class="problem-label">問題設定</h4>
+        <ul class="condition">
+            <li>台形</li>
+            <li>垂線</li>
+            <li>有名角</li>
+        </ul>
+        <p>B問題(C)、C問題(C)に手こずり幾何を後回しにしていたら、意外と解けなかった。</p>
+        <p>台形だし垂線もあるし相似だと思ったが、うまく使えなかった。</p>
+        <p>無理やり点を打って相似を作って解いた。</p>
+        <h4 class="problem-label">解法</h4>
+        <p><u>求める長さに垂直な線分の長さが与えられていた</u>ので、面積を利用して計算する。等積変形も用いる。</p>
+
+    </div>
+    <div class="problem">
+        <h3>OMCB083(D) <span class="info">(Diff: 1110, WA: 3, Date: 26/06/24)</span></h3>
+        <h4 class="problem-label">問題設定</h4>
+        <ul class="condition">
+            <li>二等辺三角形</li>
+            <li>垂線</li>
+            <li>共円</li>
+            <li>長さの条件</li>
+        </ul>
+        <p>円周角の定理から新しく二等辺三角形を見つけ、直角の条件から相似が見えた！</p>
+        <p>三平方と相似を用いて終了。最後の2乗あたりの計算ミスでWAしたのがもったいない。</p>
+    </div>
+
+    <div class="problem">
+        <h3>PILAME杯2026第2問 <span class="info">(Diff: -, WA: -, Date: 26/06/21)</span></h3>
+        <h4 class="problem-label">問題設定</h4>
+        <ul class="condition">
+            <li>平行四辺形</li>
+            <li>垂線</li>
+            <li>中点</li>
+        </ul>
+        <p>点を打つことで相似が作れると分かった。その後2つの垂線の足が一致すると気づき、計算をした。</p>
+    </div>
+
+</main>
+
+<script id="MathJax-script" async
+            src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</body>
+</html>
